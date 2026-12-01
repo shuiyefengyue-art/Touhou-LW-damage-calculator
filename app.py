@@ -150,6 +150,7 @@ if st.button("計算要素を確認"):
                     st.write(f"蓄力 = {debug['tunk']}")
                     st.write(f"共鳴(ダメージアップ) = {debug['resdmg']}%")
                     st.write(f"ゾーン(ダメージアップ) = {debug['zondmg']}%")
+                    st.write(f"響奏(ダメージアップ) = {debug['condmg']}%")
                     st.write(f"注目 = {debug['focus']}")
                     st.write(f"単体&全体補正 = {debug['solo']}")
                     st.write(f"ターン強化 = {debug['turn']}")

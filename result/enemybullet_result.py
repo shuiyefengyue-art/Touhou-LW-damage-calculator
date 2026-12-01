@@ -107,10 +107,6 @@ def es_bs_result(s,es,a,d):
 
             bullet_power = (
                 b_power
-                * (
-                    1
-                    + a["conpower"] /100
-                )
             )
 
             if d == "諏訪子":

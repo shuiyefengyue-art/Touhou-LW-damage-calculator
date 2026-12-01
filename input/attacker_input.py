@@ -69,9 +69,9 @@ def run():
         "uniyangatk": 0,
         "budagi": 0,
         "budyangatk": 0,
-        "conpower": 0,
         "conyangatk": 0,
-        "conyangdef": 0
+        "conyangdef": 0,
+        "condmg": 0
     }
 
     with st.container(height=450):
@@ -522,22 +522,22 @@ def run():
             value=attacker["budyangatk"]
         )
 
-        attacker["conpower"] = st.number_input(
-            "響奏(威力)(%)",
-            min_value=0,
-            value=attacker["conpower"]
-        )
-
         attacker["conyangatk"] = st.number_input(
-            "響奏(陽攻)(%)",
+            "響奏(陽攻)(加算される値を入力 例:150%の場合、攻撃側の陽攻ステータス*1.5の値を入力)",
             min_value=0,
             value=attacker["conyangatk"]
         )
 
         attacker["conyangdef"] = st.number_input(
-            "響奏(陽防)(%)",
+            "響奏(陽防)(加算される値を入力)",
             min_value=0,
             value=attacker["conyangdef"]
+        )
+
+        attacker["condmg"] = st.number_input(
+            "響奏(ダメージアップ)(%)",
+            min_value=0,
+            value=attacker["condmg"]
         )
 
         return attacker

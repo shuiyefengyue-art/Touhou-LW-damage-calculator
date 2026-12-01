@@ -55,6 +55,10 @@ def d_result(t,eb,a):
                     1 
                     + a["zondmg"] / 100
                 )
+                * (
+                    1
+                    + a["condmg"] / 100
+                )
                 * data["focus"]
                 * data["solo"]
                 / t
@@ -88,6 +92,10 @@ def d_result(t,eb,a):
                 * (
                     1 
                     + a["zondmg"] / 100
+                )
+                * (
+                    1
+                    + a["condmg"] / 100
                 )
                 * data["focus"]
                 * data["solo"]
@@ -124,6 +132,10 @@ def d_result(t,eb,a):
                 * (
                     1 
                     + a["zondmg"] / 100
+                )
+                * (
+                    1
+                    + a["condmg"] / 100
                 )
                 * data["focus"]
                 * data["solo"]
@@ -173,6 +185,10 @@ def d_result(t,eb,a):
                     1 
                     + a["zondmg"] / 100
                 )
+                * (
+                    1
+                    + a["condmg"] / 100
+                )
                 * data["focus"]
                 * data["solo"]
                 / t
@@ -205,6 +221,7 @@ def d_result(t,eb,a):
             "tunk": a["tunk"],
             "resdmg": a["resdmg"],
             "zondmg": a["zondmg"],
+            "condmg": a["condmg"],
             "focus": data["focus"],
             "solo": data["solo"],
             "turn": t

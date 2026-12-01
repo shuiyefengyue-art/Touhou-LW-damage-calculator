@@ -33,6 +33,7 @@ def a_result(a,d):
         (
             a["yangatksta"]
             + a["yangatkadd"]
+            + a["conyangatk"]
         )
         * 0.875 ** a["poison"]
         * function.statusfactor(a["yangatkbuff"],a["yangatkbuffeter"],a["yangatk2buff"])
@@ -43,10 +44,6 @@ def a_result(a,d):
         * (
             1
             + a["budyangatk"] / 100
-        )
-        * (
-            1
-            + a["conyangatk"] / 100
         )
     )
 
@@ -72,13 +69,10 @@ def a_result(a,d):
         (
             a["yangdefsta"]
             + a["yangdefadd"]
+            + a["conyangdef"]
         )
         * 0.875 ** a["poison"]
         * function.statusfactor(a["yangdefbuff"],a["yangdefbuffeter"],a["yangdef2buff"])
-        *(
-            1
-            + a["conyangdef"] / 100
-        )
     )
 
     if d == "神奈子":
@@ -118,7 +112,8 @@ def a_result(a,d):
         "yindef": a_yindef,
         "tunk": a_tunk,
         "resdmg": a["resdmg"],
-        "zondmg": a["zondmg"]
+        "zondmg": a["zondmg"],
+        "condmg": a["condmg"]
     }
 
     return a_result
