@@ -10,7 +10,7 @@ DATA = {
     "favup": 0,
     "favcut": 25,
     "unfavup": 0,
-    "unfavcut": 25,
+    "unfavcut": 0,
     "fullbreak": 0,
     "poison": 0,
     "burn": 0,
