@@ -32,19 +32,16 @@ def a_result(a,d):
     a_yangatk = (
         (
             a["yangatksta"]
+            * (
+                1
+                + a["uniyangatk"] / 100
+                + a["budyangatk"] / 100
+                + a["conyangatk"] / 100
+            )
             + a["yangatkadd"]
-            + a["conyangatk"]
         )
         * 0.875 ** a["poison"]
         * function.statusfactor(a["yangatkbuff"],a["yangatkbuffeter"],a["yangatk2buff"])
-        * (
-            1
-            + a["uniyangatk"] / 100
-        )
-        * (
-            1
-            + a["budyangatk"] / 100
-        )
     )
 
     if d == "早苗":
@@ -68,8 +65,11 @@ def a_result(a,d):
     a_yangdef = (
         (
             a["yangdefsta"]
+            * (
+                1
+                + a["conyangdef"]
+            )
             + a["yangdefadd"]
-            + a["conyangdef"]
         )
         * 0.875 ** a["poison"]
         * function.statusfactor(a["yangdefbuff"],a["yangdefbuffeter"],a["yangdef2buff"])

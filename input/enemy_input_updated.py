@@ -384,7 +384,7 @@ def run():
                 )
 
                 enemy["concridef"] = st.number_input(
-                    "響奏(CRI防御)(%)(例:ZSTH-0001霧雨魔理沙なら10*6=60)",
+                    "響奏(CRI防御)(%)(例:LS.1霧雨魔理沙なら3*6=18)",
                     min_value=0,
                     value=enemy["concridef"],
                     key=f"enemy_{i}_concridef"

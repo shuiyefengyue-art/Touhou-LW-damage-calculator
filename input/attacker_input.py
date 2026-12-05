@@ -82,37 +82,37 @@ def run():
         )
 
         attacker["maxHP"] = st.number_input(
-            "最大HP(絵札補正を足した値)",
+            "最大HP(元ステ+絵札補正)",
             min_value=1,
             value=attacker["maxHP"]
         )
 
         attacker["agista"] = st.number_input(
-            "速力ステータス(絵札補正を足した値)",
+            "速力ステータス(元ステ+絵札補正)",
             min_value=1,
             value=attacker["agista"]
         )
 
         attacker["yangatksta"] = st.number_input(
-            "陽攻ステータス(絵札補正を足した値)",
+            "陽攻ステータス(元ステ+絵札補正)",
             min_value=1,
             value=attacker["yangatksta"]
         )
 
         attacker["yinatksta"] = st.number_input(
-            "陰攻ステータス(絵札補正を足した値)",
+            "陰攻ステータス(元ステ+絵札補正)",
             min_value=1,
             value=attacker["yinatksta"]
         )
 
         attacker["yangdefsta"] = st.number_input(
-            "陽防ステータス(絵札補正を足した値)",
+            "陽防ステータス(元ステ+絵札補正)",
             min_value=1,
             value=attacker["yangdefsta"]
         )
 
         attacker["yindefsta"] = st.number_input(
-            "陰防ステータス(絵札補正を足した値)",
+            "陰防ステータス(元ステ+絵札補正)",
             min_value=1,
             value=attacker["yindefsta"]
         )
@@ -523,13 +523,13 @@ def run():
         )
 
         attacker["conyangatk"] = st.number_input(
-            "響奏(陽攻)(加算される値を入力 例:150%の場合、攻撃側の陽攻ステータス*1.5の値を入力)",
+            "響奏(陽攻)(%)",
             min_value=0,
             value=attacker["conyangatk"]
         )
 
         attacker["conyangdef"] = st.number_input(
-            "響奏(陽防)(加算される値を入力)",
+            "響奏(陽防)(%)",
             min_value=0,
             value=attacker["conyangdef"]
         )
