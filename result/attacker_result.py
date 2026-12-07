@@ -18,14 +18,6 @@ def a_result(a,d):
             1
             + a["zonagi"] / 100
         )
-        * (
-            1
-            + a["uniyangatk"] / 100
-        )
-        * (
-            1
-            + a["budyangatk"] / 100
-        )
     )
 
     # 陽攻
@@ -67,7 +59,7 @@ def a_result(a,d):
             a["yangdefsta"]
             * (
                 1
-                + a["conyangdef"]
+                + a["conyangdef"] / 100
             )
             + a["yangdefadd"]
         )
