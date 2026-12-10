@@ -433,19 +433,19 @@ def run():
         attacker["element_buffs"] = a_element_buffs
 
         attacker["HPtunk"] = st.number_input(
-            "蓄力(HP)の基礎倍率(%)",
+            "蓄力(HP)の基礎倍率(%)(例:F1霧雨魔理沙なら100)",
             min_value=0,
             value=attacker["HPtunk"]
         )
 
         attacker["powertunk"] = st.number_input(
-            "蓄力(霊力)の基礎倍率(%)",
+            "蓄力(霊力)の基礎倍率(%)(例:L80茨木華扇なら20)",
             min_value=0,
             value=attacker["powertunk"]
         )
 
         attacker["grazetunk"] = st.number_input(
-            "蓄力(結界)の基礎倍率(%)",
+            "蓄力(結界)の基礎倍率(%)(例:L80八雲藍なら20)",
             min_value=0,
             value=attacker["grazetunk"]
         )
