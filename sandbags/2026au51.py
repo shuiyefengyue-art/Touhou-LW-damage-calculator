@@ -5,7 +5,7 @@ DATA = {
     "lv": 100,
     "unfavourables": ["月", "木"],
     "favourables": ["日", "火", "水", "金", "土", "星"],
-    "yangdefsta": 6200,
+    "yangdefsta": 6800,
     "yindefsta": 14000,
     "favup": 0,
     "favcut": 30,
