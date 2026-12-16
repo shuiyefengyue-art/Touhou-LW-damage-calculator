@@ -77,20 +77,20 @@ DATA = {
         },
         # 6段目
         {
-            "power": 13.09,
-            "rawcriacc": 10,
+            "power": 33.39,
+            "rawcriacc": 50,
             "slice": 0,
-            "hard": 140,
-            "numbers": 3,
-            "type": "レーザー弾",
-            "element": "星",
-            "yangyin": "陰気",
+            "hard": 160,
+            "numbers": 1,
+            "type": "通常弾",
+            "element": "日",
+            "yangyin": "陽気",
             "criaccupper": [],
             "mirror": "いいえ",
             "penetrate": "いいえ",
         },
     ],
 
-    "card_type_buffs": [("光弾", 50), ("レーザー弾", 50)],
-    "card_element_buffs": [("星", 50)]
+    "card_type_buffs": [("通常弾", 60)],
+    "card_element_buffs": [("日", 50)]
 }
