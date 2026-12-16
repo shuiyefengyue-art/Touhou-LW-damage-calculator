@@ -1,19 +1,19 @@
-NAME = "C5=幽香:スノウドロップスパーク"
+NAME = "C5=慧音:歴史は雪夜に創られる"
 
 DATA = {
     "soloall": "全体",
-    "lv": 28,
+    "lv": 29,
 
     "bullets": [
         # 1段目
         {
             "power": 5.24,
             "rawcriacc": 10,
-            "slice": 200,
-            "hard": 0,
+            "slice": 0,
+            "hard": 220,
             "numbers": 25,
-            "type": "レーザー弾",
-            "element": "星",
+            "type": "質量弾",
+            "element": "月",
             "yangyin": "陰気",
             "criaccupper": [],
             "mirror": "いいえ",
@@ -21,15 +21,15 @@ DATA = {
         },
         # 2段目
         {
-            "power": 7.85,
+            "power": 6.55,
             "rawcriacc": 10,
             "slice": 0,
             "hard": 0,
-            "numbers": 5,
-            "type": "エネルギー弾",
+            "numbers": 6,
+            "type": "質量弾",
             "element": "水",
             "yangyin": "陰気",
-            "criaccupper": ["弾性弾"],
+            "criaccupper": ["爆破弾"],
             "mirror": "いいえ",
             "penetrate": "いいえ",
         },
@@ -37,27 +37,27 @@ DATA = {
         {
             "power": 7.85,
             "rawcriacc": 10,
-            "slice": 140,
+            "slice": 0,
             "hard": 0,
             "numbers": 5,
-            "type": "レーザー弾",
-            "element": "星",
+            "type": "質量弾",
+            "element": "月",
             "yangyin": "陰気",
-            "criaccupper": ["弾性弾"],
+            "criaccupper": [],
             "mirror": "いいえ",
             "penetrate": "いいえ",
         },
         # 4段目
         {
-            "power": 9.82,
+            "power": 7.85,
             "rawcriacc": 10,
-            "slice": 140,
-            "hard": 0,
-            "numbers": 4,
-            "type": "レーザー弾",
-            "element": "星",
+            "slice": 0,
+            "hard": 85,
+            "numbers": 5,
+            "type": "質量弾",
+            "element": "月",
             "yangyin": "陰気",
-            "criaccupper": ["弾性弾"],
+            "criaccupper": [],
             "mirror": "いいえ",
             "penetrate": "いいえ",
         },
@@ -66,12 +66,12 @@ DATA = {
             "power": 9.82,
             "rawcriacc": 10,
             "slice": 0,
-            "hard": 0,
+            "hard": 90,
             "numbers": 4,
-            "type": "エネルギー弾",
+            "type": "御札弾",
             "element": "水",
             "yangyin": "陰気",
-            "criaccupper": ["弾性弾"],
+            "criaccupper": ["爆破弾"],
             "mirror": "いいえ",
             "penetrate": "いいえ",
         },
@@ -79,11 +79,11 @@ DATA = {
         {
             "power": 9.82,
             "rawcriacc": 10,
-            "slice": 200,
-            "hard": 0,
+            "slice": 0,
+            "hard": 220,
             "numbers": 4,
-            "type": "レーザー弾",
-            "element": "星",
+            "type": "質量弾",
+            "element": "月",
             "yangyin": "陰気",
             "criaccupper": [],
             "mirror": "いいえ",
@@ -91,8 +91,8 @@ DATA = {
         },
     ],
 
-    "card_type_buffs": [("レーザー弾", 50)],
-    "card_element_buffs": [("星", 50)]
+    "card_type_buffs": [("質量弾", 50)],
+    "card_element_buffs": [("月", 50)]
 }
 
 
