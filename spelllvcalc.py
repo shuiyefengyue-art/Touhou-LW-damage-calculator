@@ -1,18 +1,18 @@
-NAME = "C5=慧音:歴史は雪夜に創られる"
+NAME = "A8&永琳:天網蜘網捕蝶の法　密葬"
 
 DATA = {
     "soloall": "全体",
-    "lv": 29,
+    "lv": 30,
 
     "bullets": [
         # 1段目
         {
-            "power": 5.24,
+            "power": 5.45,
             "rawcriacc": 10,
-            "slice": 0,
-            "hard": 220,
-            "numbers": 25,
-            "type": "質量弾",
+            "slice": 140,
+            "hard": 0,
+            "numbers": 21,
+            "type": "尖弾",
             "element": "月",
             "yangyin": "陰気",
             "criaccupper": [],
@@ -21,26 +21,26 @@ DATA = {
         },
         # 2段目
         {
-            "power": 6.55,
-            "rawcriacc": 10,
-            "slice": 0,
-            "hard": 0,
-            "numbers": 6,
-            "type": "質量弾",
-            "element": "水",
-            "yangyin": "陰気",
-            "criaccupper": ["爆破弾"],
-            "mirror": "いいえ",
-            "penetrate": "いいえ",
-        },
-        # 3段目
-        {
             "power": 7.85,
             "rawcriacc": 10,
             "slice": 0,
             "hard": 0,
             "numbers": 5,
-            "type": "質量弾",
+            "type": "レーザー弾",
+            "element": "日",
+            "yangyin": "陰気",
+            "criaccupper": ["精密弾"],
+            "mirror": "いいえ",
+            "penetrate": "いいえ",
+        },
+        # 3段目
+        {
+            "power": 8.51,
+            "rawcriacc": 10,
+            "slice": 100,
+            "hard": 0,
+            "numbers": 5,
+            "type": "尖弾",
             "element": "月",
             "yangyin": "陰気",
             "criaccupper": [],
@@ -49,15 +49,15 @@ DATA = {
         },
         # 4段目
         {
-            "power": 7.85,
+            "power": 9.16,
             "rawcriacc": 10,
             "slice": 0,
-            "hard": 85,
+            "hard": 0,
             "numbers": 5,
-            "type": "質量弾",
-            "element": "月",
+            "type": "レーザー弾",
+            "element": "日",
             "yangyin": "陰気",
-            "criaccupper": [],
+            "criaccupper": ["精密弾"],
             "mirror": "いいえ",
             "penetrate": "いいえ",
         },
@@ -65,24 +65,24 @@ DATA = {
         {
             "power": 9.82,
             "rawcriacc": 10,
-            "slice": 0,
-            "hard": 90,
-            "numbers": 4,
-            "type": "御札弾",
-            "element": "水",
+            "slice": 100,
+            "hard": 0,
+            "numbers": 5,
+            "type": "尖弾",
+            "element": "月",
             "yangyin": "陰気",
-            "criaccupper": ["爆破弾"],
+            "criaccupper": ["精密弾"],
             "mirror": "いいえ",
             "penetrate": "いいえ",
         },
         # 6段目
         {
-            "power": 9.82,
+            "power": 10.47,
             "rawcriacc": 10,
-            "slice": 0,
-            "hard": 220,
-            "numbers": 4,
-            "type": "質量弾",
+            "slice": 140,
+            "hard": 0,
+            "numbers": 5,
+            "type": "尖弾",
             "element": "月",
             "yangyin": "陰気",
             "criaccupper": [],
@@ -91,7 +91,7 @@ DATA = {
         },
     ],
 
-    "card_type_buffs": [("質量弾", 50)],
+    "card_type_buffs": [("尖弾", 45)],
     "card_element_buffs": [("月", 50)]
 }
 
